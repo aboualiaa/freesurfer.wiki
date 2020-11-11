@@ -1,4 +1,0 @@
-
-* MRI
-* MRIS
-* DMRI
