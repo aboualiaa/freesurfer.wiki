@@ -1,5 +1,3 @@
-Welcome to the freesurfer wiki!
-
 ## I want to...
 
 [Learn Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/Tutorials)
@@ -13,3 +11,13 @@ Welcome to the freesurfer wiki!
 [Talk about Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSupport)
 
 [Report an Issue](https://github.com/aboualiaa/freesurfer/issues/new)
+
+## Modules
+
+* MRI
+* MRIS
+* FMRI
+* DMRI
+* PET PVC
+* Multimodal
+* Tracula
